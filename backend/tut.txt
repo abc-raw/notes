@@ -1,0 +1,20 @@
+// created random values for token key
+
+require('crypto').randomBytes(64).toString('hex');
+
+// set up routes
+
+// signup
+1. check if valid credentials,
+2. check if user exists,
+3. create a new user
+4. generate token
+5. redirect to dashboard
+
+
+// login
+1. check if valid inputs
+2. check if user exists
+3. check if password matches
+4. generate tokenkeys
+5. redirect to dashboard

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Jelly</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="container dashboard-wrapper">
+      <div class="dashboard-card">
+        <div class="dashboard-header">
+          <h1 class="dashboard-title">Welcome back, <%= username %>!</h1>
+          <p class="dashboard-subtitle">
+            You are signed in with <strong><%= email %></strong>.
+          </p>
+        </div>
+
+        <div class="dashboard-body">
+          <div class="dashboard-stats">
+            <div class="stat-item">
+              <h3>12</h3>
+              <p>Total Notes</p>
+            </div>
+            <div class="stat-item">
+              <h3>3</h3>
+              <p>Folders</p>
+            </div>
+            <div class="stat-item">
+              <h3>5</h3>
+              <p>Tags</p>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h2>Recent Notes</h2>
+            <div class="notes-list">
+              <div class="note-item">
+                <h4>Meeting Notes</h4>
+                <p>Discussed project timeline and deliverables...</p>
+                <small>2 hours ago</small>
+              </div>
+              <div class="note-item">
+                <h4>Ideas for App</h4>
+                <p>New features to implement...</p>
+                <small>1 day ago</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-actions">
+            <a href="/notes" class="btn btn-primary">View All Notes</a>
+            <a href="/folders" class="btn btn-secondary">Manage Folders</a>
+            <a href="/tags" class="btn btn-outline">Edit Tags</a>
+            <form action="/api/auth/logout" method="POST" class="logout-form">
+              <button type="submit" class="btn btn-outline">Logout</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
